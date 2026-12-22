@@ -1,4 +1,5 @@
 // Left on Read, One Sentence: Your Funniest Excuse
+// Guard: exactly one sentence, no links or handles, under 240 characters.
 // Writes a single-sentence excuse to entry.txt in the output directory.
 
 import { mkdirSync, writeFileSync } from "node:fs";
